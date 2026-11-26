@@ -1,4 +1,70 @@
 .chip {
+  &.it25-chip {
+    //padding: 16px ;
+    line-height: $v-gap * 2.5;
+    min-width: initial;
+    .chip-label {
+      height: $v-gap * 2; // da reimpostare
+      font-size: 1.125rem;
+    }
+    &.chip-filter {
+      border-color: $primary;
+      background-color: white;
+      &:hover {
+        background-color: $color-background-secondary-hover;
+      }
+      .chip-label {
+        font-size: 0.875rem;
+      }
+    }
+    &.chip-lg {
+      //padding: 16px;
+      line-height: $v-gap * 3.5;
+      min-width: initial;
+      .chip-label {
+        height: $v-gap * 2; // da reimpostare
+        font-size: 1.5rem;
+      }
+    }
+    &.chip-reverse {
+      background-color: $primary;
+      border-color: white;
+      color: white;
+
+      & > .chip-label {
+        color: white;
+      }
+
+      &:hover {
+        background-color: white;
+        border-color: $primary;
+
+        & > .chip-label {
+          color: $primary;
+        }
+      }
+    }
+    &.chip-outline {
+      background-color: white;
+      border-color: $primary;
+      color: $primary;
+
+      & > .chip-label {
+        color: $primary;
+      }
+
+      &:hover {
+        background-color: $primary;
+        border-color: white;
+
+        & > .chip-label {
+          color: white;
+        }
+      }
+    }
+  }
+
+  // correzione colori per accessibilità
   &.chip-warning {
     border-color: adjust-color($warning, $lightness: -25%);
     color: adjust-color($warning, $lightness: -25%);
