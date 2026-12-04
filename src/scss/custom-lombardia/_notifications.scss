@@ -7,4 +7,72 @@
       }
     }
   }
+  &.it25-alert {
+    top: 16px;
+    bottom: auto;
+    border-color: transparent !important;
+    border-radius: 16px;
+    box-shadow: none;
+    h5 {
+      font-size: 1.125rem;
+      color: $color-text-base;
+      //margin: 0;
+      //position: relative;
+      font-weight: 600;
+    }
+    p {
+      font-size: 1.125rem;
+      line-height: 1.5rem;
+      margin-left: 0;
+      margin-bottom: 0;
+    }
+    &.with-icon {
+      h5 {
+        margin-left: 0;
+        .icon {
+          position: static;
+        }
+      }
+    }
+
+    &.success {
+      background: #e0efdf;
+    }
+    &.warning {
+      background: #fcebd7;
+    }
+    &.error {
+      background: #f4d8d6;
+    }
+    &.info {
+      background: #f6f7f9;
+    }
+  }
 }
+
+@include media-breakpoint-up(md) {
+  .notification {
+    &.it25-alert {
+      right: auto;
+      top: auto;
+      bottom: 16px;
+    }
+  }
+}
+
+/*
+  &.with-icon {
+    border-top: 4px solid $color-border-secondary;
+    h5 {
+      .icon {
+        position: absolute;
+        top: -8px;
+        left: -38px;
+      }
+    }
+    h5,
+    p {
+      margin-left: 2rem;
+    }
+  }
+*/
