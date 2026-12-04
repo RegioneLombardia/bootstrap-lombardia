@@ -9,5 +9,3 @@ lgdd: "Linee Guida per il design digitale"
 ds: "Design System"
 lg: "Linee Guida di Regione Lombardia"
 dsl: "Design System di Regione Lombardia"
-dtl1: '<svg class="icon icon-sm icon-primary"><use href="'
-dtl2: '/dist/svg/sprites.svg#it-arrow-right"></use></svg>'

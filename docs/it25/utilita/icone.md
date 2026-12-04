@@ -69,5 +69,5 @@ document.addEventListener('DOMContentLoaded', function() {
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per l'utilizzo delle icone e il loro dimensionamento e colorazione, si consulti la voce:  
-**[{{ site.data.short.link }}Icone]({{ site.baseurl }}/docs/utilities/icone/)**.
+**[{% include it25/dtlink.html %}Icone]({{ site.baseurl }}/docs/utilities/icone/)**.
 {% endcapture %}{% include callout.html content=callout type="info" %}

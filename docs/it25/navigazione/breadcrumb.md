@@ -25,5 +25,5 @@ Le Linee Guida per il design digitale di Regione Lombardia prevedono breadcrumbs
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per i dettagli tecnici sulla costruzione dei breadcrumb si veda la voce:  
-**[{{ site.data.short.link }}Breadcrumbs]({{ site.baseurl }}/docs/menu-di-navigazione/breadcrumbs/)**
+**[{% include it25/dtlink.html %}Breadcrumbs]({{ site.baseurl }}/docs/menu-di-navigazione/breadcrumbs/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}

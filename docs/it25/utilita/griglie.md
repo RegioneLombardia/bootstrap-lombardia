@@ -18,5 +18,5 @@ La ridisposizione dei contenuti, a seconda delle dimensione dello schermo, garan
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per i dettagli della costruzione delle griglie si consulti la voce:  
-**[{{ site.data.short.link }}Griglie]({{ site.baseurl }}/docs/organizzare-gli-spazi/griglie/)**.
+**[{% include it25/dtlink.html %}Griglie]({{ site.baseurl }}/docs/organizzare-gli-spazi/griglie/)**.
 {% endcapture %}{% include callout.html content=callout type="info" %}

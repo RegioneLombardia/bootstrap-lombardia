@@ -183,7 +183,7 @@ Sanità
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per l'utilizzo delle classi di formattazione tipografica si consulti la voce:  
-**[{{ site.data.short.link }}Tipografia]({{ site.baseurl }}/docs/organizzare-i-contenuti/tipografia/)**
+**[{% include it25/dtlink.html %}Tipografia]({{ site.baseurl }}/docs/organizzare-i-contenuti/tipografia/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}
 
 

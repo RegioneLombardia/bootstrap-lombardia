@@ -220,7 +220,7 @@ Il terzo colore neutro è il bianco, pertanto non serve una classe specifica.
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per l'applicazione di **colori semantici** al testo e allo sfondo si veda alla voce:  
-**[{{ site.data.short.link }}Colori]({{ site.baseurl }}/docs/utilities/colori/)**
+**[{% include it25/dtlink.html %}Colori]({{ site.baseurl }}/docs/utilities/colori/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}
 
 

@@ -101,7 +101,7 @@ Per abilitare il funzionamento dei tooltip, nella pagina deve essere inserito il
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per le altre modalità possibili sia di abilitazione dei tooltip sia di impostazione del tipo di comparsa e scomparsa di questi componenti, si veda la voce:  
-**[{{ site.data.short.link }}Tooltip]({{ site.baseurl }}/docs/componenti/tooltip/)**
+**[{% include it25/dtlink.html %}Tooltip]({{ site.baseurl }}/docs/componenti/tooltip/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}
 
 

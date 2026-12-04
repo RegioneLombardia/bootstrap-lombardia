@@ -293,7 +293,7 @@ Il codice per la parte centrale cambia leggermente a seconda del tipo di menù d
 <span class="it25-app-name d-inline">Nome applicativo</span>
 ```
 e sostituite con `d-inline`, in modo che il nome applicativo compaia anche sugli schermi di piccole dimensioni.  
-Naturalmente, se il nome apllicativo è molto lungo, si può decidere di visualizzarne, sugli schermi piccoli, una versione abbreviata sempre giocando sulle classi **[{{ site.data.short.link }}Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/)**
+Naturalmente, se il nome apllicativo è molto lungo, si può decidere di visualizzarne, sugli schermi piccoli, una versione abbreviata sempre giocando sulle classi **[{% include it25/dtlink.html %}Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/)**
 
 ## Attivazione 
 **Per attivare il funzionamento** di tutti i tipi di menù, **è necessario invocare la funzione** :

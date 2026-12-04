@@ -42,5 +42,5 @@ Per vedere il funzionamento potete guardare la pagina: [esempio Cookiebar]({{ si
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per ulteriori dettagli tecnici sulla cookiebar si veda la voce:  
-**[{{ site.data.short.link }}Cookiebar]({{ site.baseurl }}/docs/componenti/cookiebar/)**
+**[{% include it25/dtlink.html %}Cookiebar]({{ site.baseurl }}/docs/componenti/cookiebar/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}

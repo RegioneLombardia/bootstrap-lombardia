@@ -44,7 +44,7 @@ Per abilitare il funzionamento dei tooltip dell'esempio, è stato inserito nella
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Questo componente è costruito sull a base del componente di {{ site.data.short.bi }}:  
-**[{{ site.data.short.link }}Steppers]({{ site.baseurl }}/docs/componenti/steppers/)**
+**[{% include it25/dtlink.html %}Steppers]({{ site.baseurl }}/docs/componenti/steppers/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}
 
 

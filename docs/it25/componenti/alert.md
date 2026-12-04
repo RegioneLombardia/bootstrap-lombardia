@@ -121,8 +121,6 @@ Questo componente *alert* specifico per Regione Lombardia, si basa sul component
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per ulteriori dettagli sulle caratteristiche e l'attivazione delle funzionalità del componente, si consultino le voci:  
-**[{{ site.data.short.dtl1 }}{{ site.baseurl }}{{ site.data.short.dtl2 }}
-Notifiche]({{ site.baseurl }}/docs/componenti/notifiche/)**  
-**[{{ site.data.short.dtl1 }}{{ site.baseurl }}{{ site.data.short.dtl2 }}
-Attivazione tramite codice]({{ site.baseurl }}/docs/componenti/notifiche/#attivazione-tramite-codice)**
+**[{% include it25/dtlink.html %}Notifiche]({{ site.baseurl }}/docs/componenti/notifiche/)**  
+**[{% include it25/dtlink.html %}Attivazione tramite codice]({{ site.baseurl }}/docs/componenti/notifiche/#attivazione-tramite-codice)**
 {% endcapture %}{% include callout.html content=callout type="info" %}

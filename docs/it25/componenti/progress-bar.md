@@ -44,5 +44,5 @@ La barra standard è molto sottile, per ottenere un spessore maggiore va utilizz
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per i dettagli tecnici sulla costruzione delle progress bar si veda la voce:  
-**[{{ site.data.short.link }}Progress bar]({{ site.baseurl }}/docs/componenti/progress-indicators/#progress-bar)**
+**[{% include it25/dtlink.html %}Progress bar]({{ site.baseurl }}/docs/componenti/progress-indicators/#progress-bar)**
 {% endcapture %}{% include callout.html content=callout type="info" %}

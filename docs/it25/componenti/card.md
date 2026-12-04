@@ -270,7 +270,7 @@ toc: yes
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per ulteriori dettagli tecnici sulle card si veda la voce:  
-**[{{ site.data.short.link }}Card]({{ site.baseurl }}/docs/componenti/card/)**
+**[{% include it25/dtlink.html %}Card]({{ site.baseurl }}/docs/componenti/card/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}
 
 

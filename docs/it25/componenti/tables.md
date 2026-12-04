@@ -111,5 +111,5 @@ Si ottiene aggiungendo la classe `it25-md`
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per ulteriori dettagli tecnici sulle tabelle si veda la voce:  
-**[{{ site.data.short.link }}Tabelle]({{ site.baseurl }}/docs/organizzare-i-contenuti/tabelle/)**
+**[{% include it25/dtlink.html %}Tabelle]({{ site.baseurl }}/docs/organizzare-i-contenuti/tabelle/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}

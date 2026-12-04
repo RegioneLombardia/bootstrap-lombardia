@@ -57,5 +57,5 @@ Il {{ site.data.short.dsl }} prevede specifici tipi di arrotondamento:
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per ulteriori opzioni per l'applicazione dei bordi si veda alla voce:  
-**[{{ site.data.short.link }}Bordi]({{ site.baseurl }}/docs/organizzare-gli-spazi/bordi/)**
+**[{% include it25/dtlink.html %}Bordi]({{ site.baseurl }}/docs/organizzare-gli-spazi/bordi/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}

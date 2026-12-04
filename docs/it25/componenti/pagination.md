@@ -86,5 +86,5 @@ Tendenzialmente si trova nella parte in **basso a destra o al centro** della pag
 {% capture callout %}
 ## {{ site.data.short.dt }}
 Per ulteriori dettagli tecnici sul pager si veda la voce:  
-**[{{ site.data.short.link }}Paginazione]({{ site.baseurl }}/docs/componenti/paginazione/)**
+**[{% include it25/dtlink.html %}Paginazione]({{ site.baseurl }}/docs/componenti/paginazione/)**
 {% endcapture %}{% include callout.html content=callout type="info" %}
