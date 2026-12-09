@@ -11,13 +11,13 @@
 
 <title>Alert · Bootstrap Lombardia</title>
 <!-- Bootstrap core CSS -->
-<link href="/bootstrap-lombardia/dist/css/bootstrap-lombardia.min.css?202611231536" rel="stylesheet" />
+<link href="/bootstrap-lombardia/dist/css/bootstrap-lombardia.min.css?202612090847" rel="stylesheet" />
 
 <!-- Documentation extras -->
  
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3"/>
 
-<link href="/bootstrap-lombardia/docs/assets/dist/css/docs.min.css?202611231536" rel="stylesheet" />
+<link href="/bootstrap-lombardia/docs/assets/dist/css/docs.min.css?202612090847" rel="stylesheet" />
 
 <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"> -->
 <!-- Favicons -->
@@ -94,8 +94,8 @@
     <ul class="navbar-nav flex-row ms-md-auto d-none d-md-flex">
       <li class="nav-item pe-2">
         <a title="Scarica Bootstrap Lombardia" data-toggle="tooltip" class="nav-link d-flex align-items-center"
-           href="https://github.com/RegioneLombardia/bootstrap-lombardia/releases/download/v2.7.4/bootstrap-lombardia.zip" aria-label="Download">
-          <small class="pe-2 m-0">v2.7.4</small>
+           href="https://github.com/RegioneLombardia/bootstrap-lombardia/releases/download/v2.7.5/bootstrap-lombardia.zip" aria-label="Download">
+          <small class="pe-2 m-0">v2.7.5</small>
           <svg class="icon icon-sm icon-light"><use xlink:href="/bootstrap-lombardia/dist/svg/sprites.svg#it-download"></use></svg><span class="visually-hidden">Download</span>
         </a>
       </li>
@@ -480,6 +480,10 @@
   <div class="sidebar-wrapper">
     <h3>Alert</h3>
     <ul id="toc" class="section-nav">
+<li class="toc-entry toc-h2"><a href="#desktop--mobile">Desktop + Mobile</a></li>
+<li class="toc-entry toc-h2"><a href="#posizionamento">Posizionamento</a></li>
+<li class="toc-entry toc-h2"><a href="#utilizzo-delle-classi">Utilizzo delle classi</a></li>
+<li class="toc-entry toc-h2"><a href="#specifiche-tecniche">Specifiche Tecniche</a></li>
 </ul>
   </div>
 </div>
@@ -489,24 +493,359 @@
         <main class="col-12 col-md-9 col-xl-8 py-md-3 px-md-3 bd-content">
           <h1 class="bd-title" id="content">Alert</h1>
           <p class="lead"></p>
-          <div class="h4"><span class="badge primary-bg-g1 text-black">In lavorazione</span></div>
+          <style>
+  /* Style override for Documentation purposes */
+  .test-docs .notification {
+    position: static;
+    top: auto;
+    bottom: auto;
+    right: auto;
+    left: auto;
+    transform: none;
+    display: block;
+  }
+  .test-docs .notification.dismissable {
+    position: relative;
+  }
+  .test-desktop, .test-animation {
+    width: 100%;
+    height: 500px;
+    background: #fafafa;
+    border: 1px solid #eee;
+    position: relative;
+    overflow: hidden;
+  }
+  .test-desktop .notification {
+    position: absolute;
+    display: block;
+  }
+</style>
+
+<p>Breve messaggio di testo con uno stile grafico distintivo, utile per avvisare gli utenti di un evento o di un’azione che richiede la loro attenzione.</p>
+
+<h2 id="desktop--mobile">Desktop + Mobile</h2>
+
+<div class="bd-example no_toc_section">
+<div class="container test-docs">
+  <div class="row">
+    <div class="col-12 col-md-6 mb-4">
+      <p class="mb-4"><strong>Successo</strong></p>
+      <div class="notification it25-alert with-icon success dismissable" role="alert" aria-labelledby="not1dms-title" id="not1dms">
+        <h2 id="not1dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-check-circle"></use></svg>Titolo notifica</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
+        <button type="button" class="btn notification-close">
+          <svg class="icon"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-close"></use></svg>
+          <span class="visually-hidden">Chiudi notifica: Titolo notifica</span>
+        </button>
+      </div>
+    </div>
+    <div class="col-12 col-md-6">
+      <p class="mb-4"><strong>Attenzione</strong></p>
+      <div class="notification it25-alert with-icon warning dismissable" role="alert" aria-labelledby="not2dms-title" id="not2dms">
+        <h2 id="not2dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-warning-circle"></use></svg>Titolo notifica</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
+        <button type="button" class="btn notification-close">
+          <svg class="icon"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-close"></use></svg>
+          <span class="visually-hidden">Chiudi notifica: Titolo notifica</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-12 col-md-6 mb-4">
+      <p class="mb-4"><strong>Errore</strong></p>
+      <div class="notification it25-alert with-icon error dismissable" role="alert" aria-labelledby="not3dms-title" id="not3dms">
+        <h2 id="not3dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-error"></use></svg>Titolo notifica</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
+        <button type="button" class="btn notification-close">
+          <svg class="icon"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-close"></use></svg>
+          <span class="visually-hidden">Chiudi notifica: Titolo notifica</span>
+        </button>
+      </div>
+    </div>
+    <div class="col-12 col-md-6">
+      <p class="mb-4"><strong>Info</strong></p>
+      <div class="notification it25-alert with-icon info dismissable" role="alert" aria-labelledby="not4dms-title" id="not4dms">
+        <h2 id="not4dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-info-circle"></use></svg>Titolo notifica</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
+        <button type="button" class="btn notification-close">
+          <svg class="icon"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-close"></use></svg>
+          <span class="visually-hidden">Chiudi notifica: Titolo notifica</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<div class="accordion accordion-left-icon border-bottom-0 pt-2 auto-expand-first code-example-accordion " id="accordion-example-041930" style="margin-bottom: 2rem;" data-auto-expand="true">
+  <div class="accordion-item" style="background: transparent;"><div class="d-flex justify-content-between align-items-center">
+      <h2 class="accordion-header flex-grow-1 no_toc" id="heading-example-041930">
+        <button class="accordion-button border-top-0 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-example-041930" aria-expanded="false" aria-controls="collapse-example-041930">
+          Codice HTML
+        </button>
+      </h2>
+      <div class="d-flex align-items-center">
+        <button type="button" class="btn shadow-none btn-xs btn-secondary p-2 me-2 copy-code-btn" aria-label="Copia il codice negli appunti" data-target="#collapse-example-041930">
+          <svg role="img" class="icon icon-sm align-middle icon-white" aria-label="Copia il codice negli appunti">
+            <use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-copy"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="collapse-example-041930" class="accordion-collapse collapse" data-bs-parent="#accordion-example-041930" role="region" aria-labelledby="heading-example-041930">
+      <div class="accordion-body p-0 position-relative">
+<figure class="highlight"><pre><code class="language-html" data-lang="html"><table class="rouge-table"><tbody><tr><td class="gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+</pre></td><td class="code"><pre><span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"container test-docs"</span><span class="nt">&gt;</span>
+  <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"row"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"col-12 col-md-6 mb-4"</span><span class="nt">&gt;</span>
+      <span class="nt">&lt;p</span> <span class="na">class=</span><span class="s">"mb-4"</span><span class="nt">&gt;&lt;strong&gt;</span>Successo<span class="nt">&lt;/strong&gt;&lt;/p&gt;</span>
+      <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"notification it25-alert with-icon success dismissable"</span> <span class="na">role=</span><span class="s">"alert"</span> <span class="na">aria-labelledby=</span><span class="s">"not1dms-title"</span> <span class="na">id=</span><span class="s">"not1dms"</span><span class="nt">&gt;</span>
+        <span class="nt">&lt;h2</span> <span class="na">id=</span><span class="s">"not1dms-title"</span> <span class="na">class=</span><span class="s">"h5 "</span><span class="nt">&gt;&lt;svg</span> <span class="na">class=</span><span class="s">"icon icon-sm me-1"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-check-circle"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>Titolo notifica<span class="nt">&lt;/h2&gt;</span>
+        <span class="nt">&lt;p&gt;</span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;button</span> <span class="na">type=</span><span class="s">"button"</span> <span class="na">class=</span><span class="s">"btn notification-close"</span><span class="nt">&gt;</span>
+          <span class="nt">&lt;svg</span> <span class="na">class=</span><span class="s">"icon"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-close"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>
+          <span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"visually-hidden"</span><span class="nt">&gt;</span>Chiudi notifica: Titolo notifica<span class="nt">&lt;/span&gt;</span>
+        <span class="nt">&lt;/button&gt;</span>
+      <span class="nt">&lt;/div&gt;</span>
+    <span class="nt">&lt;/div&gt;</span>
+    <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"col-12 col-md-6"</span><span class="nt">&gt;</span>
+      <span class="nt">&lt;p</span> <span class="na">class=</span><span class="s">"mb-4"</span><span class="nt">&gt;&lt;strong&gt;</span>Attenzione<span class="nt">&lt;/strong&gt;&lt;/p&gt;</span>
+      <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"notification it25-alert with-icon warning dismissable"</span> <span class="na">role=</span><span class="s">"alert"</span> <span class="na">aria-labelledby=</span><span class="s">"not2dms-title"</span> <span class="na">id=</span><span class="s">"not2dms"</span><span class="nt">&gt;</span>
+        <span class="nt">&lt;h2</span> <span class="na">id=</span><span class="s">"not2dms-title"</span> <span class="na">class=</span><span class="s">"h5 "</span><span class="nt">&gt;&lt;svg</span> <span class="na">class=</span><span class="s">"icon icon-sm me-1"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-warning-circle"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>Titolo notifica<span class="nt">&lt;/h2&gt;</span>
+        <span class="nt">&lt;p&gt;</span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;button</span> <span class="na">type=</span><span class="s">"button"</span> <span class="na">class=</span><span class="s">"btn notification-close"</span><span class="nt">&gt;</span>
+          <span class="nt">&lt;svg</span> <span class="na">class=</span><span class="s">"icon"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-close"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>
+          <span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"visually-hidden"</span><span class="nt">&gt;</span>Chiudi notifica: Titolo notifica<span class="nt">&lt;/span&gt;</span>
+        <span class="nt">&lt;/button&gt;</span>
+      <span class="nt">&lt;/div&gt;</span>
+    <span class="nt">&lt;/div&gt;</span>
+  <span class="nt">&lt;/div&gt;</span>
+  <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"row"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"col-12 col-md-6 mb-4"</span><span class="nt">&gt;</span>
+      <span class="nt">&lt;p</span> <span class="na">class=</span><span class="s">"mb-4"</span><span class="nt">&gt;&lt;strong&gt;</span>Errore<span class="nt">&lt;/strong&gt;&lt;/p&gt;</span>
+      <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"notification it25-alert with-icon error dismissable"</span> <span class="na">role=</span><span class="s">"alert"</span> <span class="na">aria-labelledby=</span><span class="s">"not3dms-title"</span> <span class="na">id=</span><span class="s">"not3dms"</span><span class="nt">&gt;</span>
+        <span class="nt">&lt;h2</span> <span class="na">id=</span><span class="s">"not3dms-title"</span> <span class="na">class=</span><span class="s">"h5 "</span><span class="nt">&gt;&lt;svg</span> <span class="na">class=</span><span class="s">"icon icon-sm me-1"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-error"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>Titolo notifica<span class="nt">&lt;/h2&gt;</span>
+        <span class="nt">&lt;p&gt;</span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;button</span> <span class="na">type=</span><span class="s">"button"</span> <span class="na">class=</span><span class="s">"btn notification-close"</span><span class="nt">&gt;</span>
+          <span class="nt">&lt;svg</span> <span class="na">class=</span><span class="s">"icon"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-close"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>
+          <span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"visually-hidden"</span><span class="nt">&gt;</span>Chiudi notifica: Titolo notifica<span class="nt">&lt;/span&gt;</span>
+        <span class="nt">&lt;/button&gt;</span>
+      <span class="nt">&lt;/div&gt;</span>
+    <span class="nt">&lt;/div&gt;</span>
+    <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"col-12 col-md-6"</span><span class="nt">&gt;</span>
+      <span class="nt">&lt;p</span> <span class="na">class=</span><span class="s">"mb-4"</span><span class="nt">&gt;&lt;strong&gt;</span>Info<span class="nt">&lt;/strong&gt;&lt;/p&gt;</span>
+      <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"notification it25-alert with-icon info dismissable"</span> <span class="na">role=</span><span class="s">"alert"</span> <span class="na">aria-labelledby=</span><span class="s">"not4dms-title"</span> <span class="na">id=</span><span class="s">"not4dms"</span><span class="nt">&gt;</span>
+        <span class="nt">&lt;h2</span> <span class="na">id=</span><span class="s">"not4dms-title"</span> <span class="na">class=</span><span class="s">"h5 "</span><span class="nt">&gt;&lt;svg</span> <span class="na">class=</span><span class="s">"icon icon-sm me-1"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-info-circle"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>Titolo notifica<span class="nt">&lt;/h2&gt;</span>
+        <span class="nt">&lt;p&gt;</span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;button</span> <span class="na">type=</span><span class="s">"button"</span> <span class="na">class=</span><span class="s">"btn notification-close"</span><span class="nt">&gt;</span>
+          <span class="nt">&lt;svg</span> <span class="na">class=</span><span class="s">"icon"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-close"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>
+          <span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"visually-hidden"</span><span class="nt">&gt;</span>Chiudi notifica: Titolo notifica<span class="nt">&lt;/span&gt;</span>
+        <span class="nt">&lt;/button&gt;</span>
+      <span class="nt">&lt;/div&gt;</span>
+    <span class="nt">&lt;/div&gt;</span>
+  <span class="nt">&lt;/div&gt;</span>
+<span class="nt">&lt;/div&gt;</span>
+</pre></td></tr></tbody></table></code></pre></figure>
+</div>
+    </div>
+  </div>
+</div>
+<script type="text/javascript">
+if (!window.accordionAutoExpandSetup) {
+  window.accordionAutoExpandSetup = true;
+
+  function initAutoExpand() {
+/*
+    const firstAccordion = document.querySelector('.auto-expand-first[data-auto-expand="true"]');
+    if (firstAccordion) {
+      const button = firstAccordion.querySelector('.accordion-button');
+      const collapse = firstAccordion.querySelector('.accordion-collapse');
+
+      if (button && collapse && button.classList.contains('collapsed')) {
+        button.classList.remove('collapsed');
+        button.setAttribute('aria-expanded', 'true');
+        collapse.classList.add('show');
+      }
+    }
+*/
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAutoExpand);
+  } else {
+    setTimeout(initAutoExpand, 0);
+  }
+}
+</script>
+
+<h2 id="posizionamento">Posizionamento</h2>
+
+<p>Desktop e tablet: in basso a sinistra.<br />
+Mobile: in alto al centro (restringere la finestra per verificare)</p>
+
+<div class="bd-example no_toc_section">
+<div class="container test-desktop">
+  <div class="notification it25-alert with-icon success dismissable" role="alert" aria-labelledby="not5dms-title" id="not5dms">
+    <h2 id="not5dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-check-circle"></use></svg>Titolo notifica</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
+    <button type="button" class="btn notification-close">
+      <svg class="icon"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-close"></use></svg>
+      <span class="visually-hidden">Chiudi notifica: Titolo notifica</span>
+    </button>
+  </div>
+</div>
+</div>
+<div class="accordion accordion-left-icon border-bottom-0 pt-2 auto-expand-first code-example-accordion " id="accordion-example-044332" style="margin-bottom: 2rem;" data-auto-expand="true">
+  <div class="accordion-item" style="background: transparent;"><div class="d-flex justify-content-between align-items-center">
+      <h2 class="accordion-header flex-grow-1 no_toc" id="heading-example-044332">
+        <button class="accordion-button border-top-0 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-example-044332" aria-expanded="false" aria-controls="collapse-example-044332">
+          Codice HTML
+        </button>
+      </h2>
+      <div class="d-flex align-items-center">
+        <button type="button" class="btn shadow-none btn-xs btn-secondary p-2 me-2 copy-code-btn" aria-label="Copia il codice negli appunti" data-target="#collapse-example-044332">
+          <svg role="img" class="icon icon-sm align-middle icon-white" aria-label="Copia il codice negli appunti">
+            <use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-copy"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="collapse-example-044332" class="accordion-collapse collapse" data-bs-parent="#accordion-example-044332" role="region" aria-labelledby="heading-example-044332">
+      <div class="accordion-body p-0 position-relative">
+<figure class="highlight"><pre><code class="language-html" data-lang="html"><table class="rouge-table"><tbody><tr><td class="gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+</pre></td><td class="code"><pre><span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"container test-desktop"</span><span class="nt">&gt;</span>
+  <span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"notification it25-alert with-icon success dismissable"</span> <span class="na">role=</span><span class="s">"alert"</span> <span class="na">aria-labelledby=</span><span class="s">"not5dms-title"</span> <span class="na">id=</span><span class="s">"not5dms"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;h2</span> <span class="na">id=</span><span class="s">"not5dms-title"</span> <span class="na">class=</span><span class="s">"h5 "</span><span class="nt">&gt;&lt;svg</span> <span class="na">class=</span><span class="s">"icon icon-sm me-1"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-check-circle"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>Titolo notifica<span class="nt">&lt;/h2&gt;</span>
+    <span class="nt">&lt;p&gt;</span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…<span class="nt">&lt;/p&gt;</span>
+    <span class="nt">&lt;button</span> <span class="na">type=</span><span class="s">"button"</span> <span class="na">class=</span><span class="s">"btn notification-close"</span><span class="nt">&gt;</span>
+      <span class="nt">&lt;svg</span> <span class="na">class=</span><span class="s">"icon"</span><span class="nt">&gt;&lt;use</span> <span class="na">href=</span><span class="s">"/bootstrap-lombardia/dist/svg/sprites.svg#it-close"</span><span class="nt">&gt;&lt;/use&gt;&lt;/svg&gt;</span>
+      <span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"visually-hidden"</span><span class="nt">&gt;</span>Chiudi notifica: Titolo notifica<span class="nt">&lt;/span&gt;</span>
+    <span class="nt">&lt;/button&gt;</span>
+  <span class="nt">&lt;/div&gt;</span>
+<span class="nt">&lt;/div&gt;</span>
+</pre></td></tr></tbody></table></code></pre></figure>
+</div>
+    </div>
+  </div>
+</div>
+<script type="text/javascript">
+if (!window.accordionAutoExpandSetup) {
+  window.accordionAutoExpandSetup = true;
+
+  function initAutoExpand() {
+/*
+    const firstAccordion = document.querySelector('.auto-expand-first[data-auto-expand="true"]');
+    if (firstAccordion) {
+      const button = firstAccordion.querySelector('.accordion-button');
+      const collapse = firstAccordion.querySelector('.accordion-collapse');
+
+      if (button && collapse && button.classList.contains('collapsed')) {
+        button.classList.remove('collapsed');
+        button.setAttribute('aria-expanded', 'true');
+        collapse.classList.add('show');
+      }
+    }
+*/
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAutoExpand);
+  } else {
+    setTimeout(initAutoExpand, 0);
+  }
+}
+</script>
+
+<h2 id="utilizzo-delle-classi">Utilizzo delle classi</h2>
+<p>La classe <code class="language-plaintext highlighter-rouge">it25-alert</code> condiziona solo l’aspetto e il posizionamento predefinito.<br />
+Questo componente <em>alert</em> specifico per Regione Lombardia, si basa sul componente <strong><a href="/bootstrap-lombardia/docs/componenti/notifiche/">Notifiche</a></strong>,</p>
+
+<div class="bd-callout bd-callout-info">
+<h2 id="specifiche-tecniche">Specifiche Tecniche</h2>
+<p>Per ulteriori dettagli sulle caratteristiche e l’attivazione delle funzionalità del componente, si consultino le voci:<br />
+<strong><a href="/bootstrap-lombardia/docs/componenti/notifiche/"><svg class="icon icon-sm icon-primary"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-arrow-right"></use></svg>
+Notifiche</a></strong><br />
+<strong><a href="/bootstrap-lombardia/docs/componenti/notifiche/#attivazione-tramite-codice"><svg class="icon icon-sm icon-primary"><use href="/bootstrap-lombardia/dist/svg/sprites.svg#it-arrow-right"></use></svg>
+Attivazione tramite codice</a></strong></p>
+</div>
+
 
         </main>
       </div>
     </div>
 
     
-<script src="/bootstrap-lombardia/dist/js/bootstrap-lombardia.bundle.min.js?202611231536"></script>
+<script src="/bootstrap-lombardia/dist/js/bootstrap-lombardia.bundle.min.js?202612090847"></script>
 
 <script>
   bootstrap.loadFonts('/bootstrap-lombardia/dist/fonts')
   bootstrap.it25Header()
-</script><script src="/bootstrap-lombardia/docs/assets/dist/js/docs.min.js?202611231536"></script>
+</script><script src="/bootstrap-lombardia/docs/assets/dist/js/docs.min.js?202612090847"></script>
 <script src="/bootstrap-lombardia/docs/assets/src/js/vendor/anchor.min.js"></script>
 <script src="/bootstrap-lombardia/docs/assets/src/js/vendor/clipboard.min.js"></script>
 <script src="/bootstrap-lombardia/docs/assets/src/js/vendor/tsparticles.min.js"></script>
 
-<script src="/bootstrap-lombardia/docs/assets/src/js/docs.js?202611231536"></script>
+<script src="/bootstrap-lombardia/docs/assets/src/js/docs.js?202612090847"></script>
 
 <script src="/bootstrap-lombardia/docs/assets/src/js/vendor/tweenjs.min.js"></script>
 <script src="/bootstrap-lombardia/docs/assets/src/js/vendor/easeljs.min.js"></script>
@@ -527,7 +866,7 @@
     { src: '/bootstrap-lombardia/docs/assets/img/cover/cover-animation-7.png', id: 'cover-7' },
   ]
 </script>-->
-<!-- <script src="/bootstrap-lombardia/docs/assets/src/js/cover-animation.js?202611231536"></script> -->
+<!-- <script src="/bootstrap-lombardia/docs/assets/src/js/cover-animation.js?202612090847"></script> -->
 <script src="https://cdn.jsdelivr.net/npm/@docsearch/js@4"></script>
 <script type="text/javascript">
   docsearch({
