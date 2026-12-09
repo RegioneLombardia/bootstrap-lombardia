@@ -44,8 +44,8 @@ Breve messaggio di testo con uno stile grafico distintivo, utile per avvisare gl
   <div class="row">
     <div class="col-12 col-md-6 mb-4">
       <p class="mb-4"><strong>Successo</strong></p>
-      <div class="notification it25-alert with-icon success dismissable" role="alert" aria-labelledby="not2dms-title" id="not2dms">
-        <h2 id="not2dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-check-circle"></use></svg>Titolo notifica</h2>
+      <div class="notification it25-alert with-icon success dismissable" role="alert" aria-labelledby="not1dms-title" id="not1dms">
+        <h2 id="not1dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-check-circle"></use></svg>Titolo notifica</h2>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
         <button type="button" class="btn notification-close">
           <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
@@ -68,8 +68,8 @@ Breve messaggio di testo con uno stile grafico distintivo, utile per avvisare gl
   <div class="row">
     <div class="col-12 col-md-6 mb-4">
       <p class="mb-4"><strong>Errore</strong></p>
-      <div class="notification it25-alert with-icon error dismissable" role="alert" aria-labelledby="not2dms-title" id="not2dms">
-        <h2 id="not2dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-error"></use></svg>Titolo notifica</h2>
+      <div class="notification it25-alert with-icon error dismissable" role="alert" aria-labelledby="not3dms-title" id="not3dms">
+        <h2 id="not3dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-error"></use></svg>Titolo notifica</h2>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
         <button type="button" class="btn notification-close">
           <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
@@ -79,8 +79,8 @@ Breve messaggio di testo con uno stile grafico distintivo, utile per avvisare gl
     </div>
     <div class="col-12 col-md-6">
       <p class="mb-4"><strong>Info</strong></p>
-      <div class="notification it25-alert with-icon info dismissable" role="alert" aria-labelledby="not2dms-title" id="not2dms">
-        <h2 id="not2dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-info-circle"></use></svg>Titolo notifica</h2>
+      <div class="notification it25-alert with-icon info dismissable" role="alert" aria-labelledby="not4dms-title" id="not4dms">
+        <h2 id="not4dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-info-circle"></use></svg>Titolo notifica</h2>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
         <button type="button" class="btn notification-close">
           <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
@@ -101,8 +101,8 @@ Mobile: in alto al centro (restringere la finestra per verificare)
 {% comment %}Example name: Posizione predefinita{% endcomment %}
 {% capture example %}
 <div class="container test-desktop">
-  <div class="notification it25-alert with-icon success dismissable" role="alert" aria-labelledby="not2dms-title" id="not2dms">
-    <h2 id="not2dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-check-circle"></use></svg>Titolo notifica</h2>
+  <div class="notification it25-alert with-icon success dismissable" role="alert" aria-labelledby="not5dms-title" id="not5dms">
+    <h2 id="not5dms-title" class="h5 "><svg class="icon icon-sm me-1"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-check-circle"></use></svg>Titolo notifica</h2>
     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor…</p>
     <button type="button" class="btn notification-close">
       <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
